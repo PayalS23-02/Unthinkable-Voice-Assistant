@@ -77,8 +77,30 @@ npm run build
 
 ---
 
-## 🌐 Hosting & Deployment
+## 🌐 Hosting & Deployment Guide
 
-Deployed on **Vercel** with automatic continuous deployment from GitHub:
-- **Live Site**: [https://unthinkable-voice-cart-ai.vercel.app](https://unthinkable-voice-cart-ai.vercel.app)
-- **Deployment Platform**: Vercel Global Edge Network
+### 1. ⚙️ Deploy Backend to Render
+1. Go to [Render Dashboard](https://dashboard.render.com/) and click **New +** ➔ **Web Service**.
+2. Connect your GitHub repository: `https://github.com/PayalS23-02/Unthinkable-Voice-Assistant`.
+3. Configure the settings:
+   - **Name**: `unthinkable-voice-assistant-backend`
+   - **Environment**: `Node`
+   - **Build Command**: `npm install`
+   - **Start Command**: `npm run server`
+   - **Plan**: `Free`
+4. Click **Deploy Web Service**.
+5. Once deployed, copy your Render service URL (e.g., `https://unthinkable-voice-assistant-backend.onrender.com`).
+
+---
+
+### 2. ⚡ Deploy Frontend to Vercel
+1. Go to [Vercel Dashboard](https://vercel.com/dashboard) and click **Add New...** ➔ **Project**.
+2. Import the GitHub repository: `PayalS23-02/Unthinkable-Voice-Assistant`.
+3. Configure project settings:
+   - **Framework Preset**: `Vite`
+   - **Root Directory**: `./` (or project root)
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `dist`
+4. In **Environment Variables**, add:
+   - `VITE_BACKEND_URL`: Paste your Render backend URL (e.g. `https://unthinkable-voice-assistant-backend.onrender.com`)
+5. Click **Deploy**.
