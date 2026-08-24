@@ -7,7 +7,7 @@
  
 ## 🔗 Live Application & Links
 
-- **🌐 Live Demo URL**: [https://unthinkable-voice-cart-ai.vercel.app](https://unthinkable-voice-cart-ai.vercel.app)
+- **🌐 Live Demo URL**: [voice-assistantps.vercel.app](voice-assistantps.vercel.app)
 - **💻 GitHub Repository**: [https://github.com/PayalS23-02/Unthinkable-Voice-Assistant](https://github.com/PayalS23-02/Unthinkable-Voice-Assistant)
 
 ---
