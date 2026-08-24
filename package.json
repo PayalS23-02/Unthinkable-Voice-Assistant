@@ -1,7 +1,13 @@
 {
-  "name": "unthinkable",
+  "name": "unthinkable-voice-assistant",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Voice Command Shopping & Assistant AI for Unthinkable Solutions",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PayalS23-02/Unthinkable-Voice-Assistant.git"
+  },
+  "author": "PayalS23-02",
   "type": "module",
   "scripts": {
     "dev": "vite",
