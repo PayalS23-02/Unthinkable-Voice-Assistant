@@ -16,7 +16,7 @@ export function Header({
           <Mic size={24} />
         </div>
         <div className="brand-text">
-          <h1>VoiceCart AI</h1>
+          <h1>Unthinkable Voice Assistant</h1>
           <p>Voice Command Shopping Assistant</p>
         </div>
       </div>

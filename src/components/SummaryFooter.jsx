@@ -45,7 +45,7 @@ export function SummaryFooter({ items, toasts }) {
     <>
       <footer className="glass-panel" style={{ padding: '1.25rem 1.75rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem' }}>
         <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
-          Powered by <strong>VoiceCart AI NLP Engine</strong> &bull; Multilingual Web Speech API
+          Powered by <strong>Unthinkable Voice Assistant NLP Engine</strong> &bull; Developed by <strong>Payal</strong>
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>

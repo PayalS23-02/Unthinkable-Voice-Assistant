@@ -1,7 +1,7 @@
-# 🎙️ VoiceCart AI - Voice Command Shopping Assistant
-### Built for Unthinkable Solutions
+# 🎙️ Unthinkable Voice Assistant - Voice Command Shopping Assistant
+### Built for Unthinkable Solutions | By Payal
 
-**VoiceCart AI** is an intelligent, voice-activated shopping list manager with real-time natural language processing (NLP), product & seasonal recommendations, smart substitute discovery, budget estimation, and multilingual Web Speech API integration.
+**Unthinkable Voice Assistant** is an intelligent, voice-activated shopping list manager with real-time natural language processing (NLP), product & seasonal recommendations, smart substitute discovery, budget estimation, and multilingual Web Speech API integration.
 
 ---
  
